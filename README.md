@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Bayar Ali 👋
 
-<!--
-**BayarAli2002/BayarAli2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**GitHub:** @BayarAli2002  
+**Location:** Erbil, Iraq
 
-Here are some ideas to get you started:
+## Tech Stack
+- Flutter / Dart
+- Angular / TypeScript
+- .NET (ASP.NET Core)
+- Firebase
+- PostgreSQL / SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+## Contact
+- LinkedIn: [https://linkedin.com/in/YOUR_LINK](https://www.linkedin.com/in/bayar-ali-7b53bb374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- Email: alibayar893@gmail.com
